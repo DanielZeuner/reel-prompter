@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-12-04",
   "scripts": [
     {
       "id": "r81",
@@ -99,6 +99,66 @@
         "Ein anderer konnte kaum Deutsch, als er zu uns kam. Wir haben ihn aufgenommen, heute arbeitet er fest bei uns. So familiär ist es hier.",
         "Was der Gast noch nicht weiß: Werde ich hier aufgenommen? Darauf antwortet keine Preisliste. Darauf antwortet so eine Geschichte.",
         "Frag dein Team diese Woche, warum sie damals geblieben sind, und lass sie genau das im nächsten Gespräch erzählen."
+      ]
+    },
+    {
+      "id": "r96",
+      "group": "DT-Funktionen · Dreh 04.12. (nach R91–R93)",
+      "label": "R96 · Funktion 1/2 · Nach dem Probetraining meldet sich bei uns keiner selbst (Kandidat ab Mo 14.12.)",
+      "paragraphs": [
+        "Das kennst du. Probetraining war super. Er sagt: Ich meld mich. Und dann hörst du nie wieder was von ihm.",
+        "Bei uns wartet keiner auf seinen Anruf. Sobald wir ihn nach dem Training als erschienen abhaken, bekommt er eine Minute später eine WhatsApp: Wie hat dir das Training gefallen?",
+        "Am nächsten Tag kommt eine SMS mit dem Link zur Anmeldung, dazu eine Mail. Nach drei Tagen eine letzte Frage. Und nach sechs Tagen steht bei uns im Team die Aufgabe: Abschluss nach Probetraining.",
+        "Im letzten Monat haben dreiundvierzig Leute nach ihrem Probetraining diese Nachricht von uns bekommen. Keiner von uns musste dafür eine Nachricht tippen.",
+        "Direkt nach dem Training ist er am wärmsten. Am nächsten Morgen hat ihn der Alltag schon wieder.",
+        "Wie viele von deinen Probetrainings letzte Woche hast du nachgefasst? Schreib die Zahl in die Kommentare."
+      ],
+      "target": 66
+    },
+    {
+      "id": "r96-klickweg",
+      "group": "DT-Funktionen · Dreh 04.12. (nach R91–R93)",
+      "label": "R96 · Klickweg (nicht sprechen) · Laptop, nur Testschule2",
+      "target": 0,
+      "paragraphs": [
+        "Nicht sprechen. Erst R96 mit dem Handy sprechen, dann am Laptop diesen Weg aufnehmen. Cap im Studio-Modus, nur Testschule2. Langsam klicken, jedes Bild 3 bis 4 Sekunden stehen lassen.",
+        "Textzeile fürs erste Bild, setzt der Schnitt ein: Probetraining war super. „Ich meld mich.“ Er meldet sich nie.",
+        "1 · app.dojotrust.de öffnen, als Schule Testschule2 wählen.",
+        "2 · Seitenleiste Automationen, dann den Ablauf „Nach dem Probetraining – Conversion“ öffnen.",
+        "3 · Die Schritte langsam von oben nach unten zeigen: Mail sofort, WhatsApp nach 1 Minute, Mail und SMS nach 1 Tag, Mail nach 3 Tagen, Aufgabe nach 6 Tagen, Status nach 14 Tagen.",
+        "4 · Seitenleiste Interessenten, Ansicht Kanban, Spalte „Probetraining gebucht“. Mit der Maus über eine Karte fahren, bis „Erschienen“ und „Nicht erschienen“ zu sehen sind. Nicht klicken.",
+        "Nichts speichern, nichts ändern. Fertig."
+      ]
+    },
+    {
+      "id": "r97",
+      "group": "DT-Funktionen · Dreh 04.12. (nach R91–R93)",
+      "label": "R97 · Funktion 2/2 · Kurs voll, und der Interessent bleibt trotzdem (Kandidat ab Mo 14.12.)",
+      "paragraphs": [
+        "Das kennst du. Dein Kurs ist voll. Der Interessent findet auf der Buchungsseite keinen freien Termin. Und dann trainiert er woanders.",
+        "Bei uns ist er dann nicht weg. Er sieht: Alle Termine sind vergeben. Und darunter einen Knopf: Benachrichtigt mich, sobald ein Termin frei ist. Ein Klick, und er steht auf der Liste.",
+        "Sagt jemand ab, ist nach spätestens einer Viertelstunde der Nächste dran. Genau einer. Wir halten ihm den Platz bis zu vierundzwanzig Stunden frei, und er bekommt eine SMS mit seinem Link zum Buchen.",
+        "Im letzten Monat haben sich bei uns achtzehn Leute so eingetragen, statt einfach zu gehen. Fünf davon haben inzwischen ihren Termin fürs Probetraining. Eine Liste dafür hat keiner von uns geführt.",
+        "Wer vor einem vollen Kurs steht, will trainieren. Den lässt man nicht einfach gehen.",
+        "Was passiert bei dir, wenn ein Kurs voll ist? Schreib es in die Kommentare."
+      ],
+      "target": 69
+    },
+    {
+      "id": "r97-klickweg",
+      "group": "DT-Funktionen · Dreh 04.12. (nach R91–R93)",
+      "label": "R97 · Klickweg (nicht sprechen) · Laptop, nur Testschule2",
+      "target": 0,
+      "paragraphs": [
+        "Stand 01:15: Die Vorbereitung „MMA voll“ prüft Claude noch und meldet sich hier bis 05:00. Steht dieser Satz noch da, R97 nur sprechen und den Klickweg auslassen.",
+        "Nicht sprechen. Erst R97 mit dem Handy sprechen, dann am Laptop diesen Weg aufnehmen. Cap im Studio-Modus, nur Testschule2. Claude hat den Kurs MMA bis 11.12. voll gemacht (Testdaten, werden nach dem Dreh zurückgebaut).",
+        "Textzeile fürs erste Bild, setzt der Schnitt ein: Kurs voll. Interessent weg? Bei uns nicht.",
+        "1 · Buchungsseite go.dojotrust.de/book/testschule2 öffnen.",
+        "2 · Kurs MMA wählen. Kontaktdaten: Max Probe, Handy 0171 3920060 (reservierte Testnummer), E-Mail max.probe@example.test. Keine echte Nummer, keine echte Adresse.",
+        "3 · Die Seite zeigt „Alle Probetrainings-Termine … sind bereits vergeben“. Kurz stehen lassen, dann den Knopf „Benachrichtigt mich, sobald ein Termin frei ist“ drücken. Bestätigung stehen lassen.",
+        "4 · app.dojotrust.de, Schule Testschule2, Seitenleiste Wartelisten. Oben bei den Vormerkungen steht Max Probe unter MMA. Stehen lassen.",
+        "5 · Nur wenn Zeit ist: Kalender, Montag 07.12., Probetraining „Kalenderprobe Vorher“ öffnen und absagen. Nach spätestens 15 Minuten steht am 07.12. „1 reserviert“, im Profil von Max Probe „Platz reserviert bis …“. Vor 8 Uhr geht keine SMS raus.",
+        "Fertig. Claude räumt Max Probe und die Testtermine danach weg."
       ]
     },
     {
