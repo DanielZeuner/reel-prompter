@@ -2,64 +2,9 @@
   "updated": "2026-12-04",
   "scripts": [
     {
-      "id": "r81",
-      "group": "DT-Reels · Nachdreh Thailand (R81 zuerst)",
-      "label": "R81 · Nachdreh 1/4 · Thailand 1: Ein Gym in Thailand rechnet ganz anders (läuft Mo 30.11.)",
-      "target": 65,
-      "paragraphs": [
-        "Ich bin gerade in Thailand. Und ich schaue mir an, wie Kampfsportschulen am anderen Ende der Welt ihren Betrieb führen.",
-        "Erste Erkenntnis: Das ist ein ganz anderes Geschäft. Die Gyms hier leben von Touristen. Sie verkaufen Monatspakete oder einzelne Trainings. Feste Mitglieder wie bei uns gibt es nicht.",
-        "Die Monatspreise sind fast auf europäischem Niveau. Die Trainer werden nach thailändischem Niveau bezahlt. Und weil alles offen ist und es immer warm ist, kostet der Betrieb fast nichts. Keine Heizung, kaum Nebenkosten.",
-        "Das kann eine Schule in Deutschland nicht kopieren. Bei uns kosten Halle, Heizung und Trainer deutsches Geld. Darum leben wir von Mitgliedern, die Jahre bleiben.",
-        "Was ich hier noch sehe, zeige ich euch die nächsten Wochen. Und wie das System aus meiner eigenen Schule bei dir funktionieren kann: Geh auf dojotrust.de und überzeug dich selbst."
-      ]
-    },
-    {
-      "id": "r86",
-      "group": "DT-Reels · Nachdreh Thailand (R81 zuerst)",
-      "label": "R86 · Nachdreh 2/4 · Thailand 2: Ein Gym ohne Mitglieder, bezahlt wird bar (läuft Mo 07.12.)",
-      "target": 76,
-      "paragraphs": [
-        "Wie verwaltet ein Gym in Thailand seine Mitglieder? Gar nicht. Es gibt keine.",
-        "Hier trainieren Touristen. Bezahlt wird bar, Hand auf Hand, für einen Monat oder ein einzelnes Training. Bürokratie gibt es kaum. Die Teams sind loyal und zufrieden mit dem, was sie haben.",
-        "Das hat zwei Seiten: weniger Stress, aber auch kaum etwas, das man nachvollziehen kann. Wo es hakt, kann dir hier keiner richtig sagen. Weil keiner darauf schaut.",
-        "Auch die Probleme sind andere als bei uns. Die Gyms leben von der Saison, die Preise ändern sich mit der Saison, und alles hängt daran, dass Touristen kommen.",
-        "Und die Touristen kommen immer wieder, weil man hier nett zu ihnen ist. Wer freundlich ist, bekommt neue Kunden.",
-        "Das gilt bei uns genauso. Mach das Probetraining gut, sei freundlich, berate ordentlich. Dann verdienst du auch dein Geld.",
-        "Und wenn du bei dir nachvollziehen willst, wo es hakt: Schau dir auf dojotrust.de an, wie wir das in meiner Schule machen."
-      ]
-    },
-    {
-      "id": "r94",
-      "group": "DT-Reels · Nachdreh Thailand (R81 zuerst)",
-      "label": "R94 · Nachdreh 3/4 · Thailand-Serie Trailer: Darum mache ich diese Serie",
-      "target": 38,
-      "paragraphs": [
-        "Ich bin gerade in Thailand. Und ich mache hier etwas, das ich so noch nirgends gesehen habe.",
-        "Ich vergleiche, wie eine Kampfsportschule in Deutschland läuft und wie ein Gym in Thailand läuft. Nicht das Training. Das Geschäft dahinter.",
-        "Dafür rede ich mit Trainern und mit Gym-Inhabern. Wer kommt hierher? Warum kommen die Leute wieder, obwohl keiner einen Vertrag hat? Und wovon lebt so ein Gym?",
-        "Am Ende sage ich euch, was eine Schule in Deutschland davon übernehmen kann. Und was nicht.",
-        "Folg mir, damit du keine Folge verpasst."
-      ]
-    },
-    {
-      "id": "r95",
-      "group": "DT-Reels · Nachdreh Thailand (R81 zuerst)",
-      "label": "R95 · Nachdreh 4/4 · Thailand-Serie Folge 2: Hier ist Muay Thai mehr als Fußball",
-      "target": 66,
-      "paragraphs": [
-        "Hier in Thailand ist Muay Thai mehr als Fußball.",
-        "Überall gibt es Stadien, überall wird trainiert. Und Menschen aus der ganzen Welt fliegen hierher, nur wegen des Kampfsports.",
-        "Dazu kommt das ganze Drumherum. Das Essen, die Leute, die gut drauf sind. Der Sport gehört hier einfach zum Leben.",
-        "Aber die Leute gehen nicht in irgendein Gym. Sie kommen immer wieder dahin, wo man sie gut auffängt. Wo die Trainer nett sind, wo die Community passt und wo man jemanden hat, an den man sich wenden kann. Viele Deutsche suchen sich hier gezielt ein Gym, in dem jemand Deutsch spricht.",
-        "Und genau das ist bei uns in Deutschland nicht anders. Ein guter Trainer allein reicht nicht. Wenn du gut trainierst, nett zu den Leuten bist, den Spirit rüberbringst und das Ganze auch gut verkaufst, dann hast du ein Produkt, das auch in Deutschland funktioniert.",
-        "Und wie das System aus meiner eigenen Schule bei dir funktionieren kann: Geh auf dojotrust.de und überzeug dich selbst."
-      ]
-    },
-    {
       "id": "r91",
-      "group": "DT-Reels · Zweiter Dreh",
-      "label": "R91 · Zweiter Dreh 3/5 · Bei uns ist „fitter werden“ nie die ganze Antwort (Vorschlag Mi 09.12.)",
+      "group": "Dreh 04.12. · 1 · Reels R91–R93",
+      "label": "R91 · läuft Mi 09.12. 21:00 · Bei uns ist „fitter werden“ nie die ganze Antwort",
       "target": 61,
       "paragraphs": [
         "Bei uns ist „fitter werden“ im Beratungsgespräch nie die ganze Antwort.",
@@ -73,8 +18,8 @@
     },
     {
       "id": "r92",
-      "group": "DT-Reels · Zweiter Dreh",
-      "label": "R92 · Zweiter Dreh 4/5 · Bei uns hört von unseren Erfolgen nur, wer kämpfen will (Vorschlag Do 10.12.)",
+      "group": "Dreh 04.12. · 1 · Reels R91–R93",
+      "label": "R92 · läuft Do 10.12. 21:00 · Bei uns hört von unseren Erfolgen nur, wer kämpfen will",
       "target": 66,
       "paragraphs": [
         "Bei uns hört im Beratungsgespräch nur der von unseren Erfolgen, der selbst kämpfen will.",
@@ -88,8 +33,8 @@
     },
     {
       "id": "r93",
-      "group": "DT-Reels · Zweiter Dreh",
-      "label": "R93 · Zweiter Dreh 5/5 · Bei uns erzählt der Berater, warum er selbst geblieben ist (Vorschlag Fr 11.12. 13:00)",
+      "group": "Dreh 04.12. · 1 · Reels R91–R93",
+      "label": "R93 · läuft Fr 11.12. 13:00 · Bei uns erzählt der Berater, warum er selbst geblieben ist",
       "target": 74,
       "paragraphs": [
         "Bei uns erzählt der Berater im Beratungsgespräch, warum er selbst geblieben ist.",
@@ -103,8 +48,8 @@
     },
     {
       "id": "r96",
-      "group": "DT-Funktionen · Dreh 04.12. (nach R91–R93)",
-      "label": "R96 · Funktion 1/2 · Nach dem Probetraining meldet sich bei uns keiner selbst (Kandidat ab Mo 14.12.)",
+      "group": "Dreh 04.12. · 2 · Funktionen R96–R97",
+      "label": "R96 · geplant Mo 14.12. 21:00 · Nach dem Probetraining meldet sich bei uns keiner selbst",
       "paragraphs": [
         "Das kennst du. Probetraining war super. Er sagt: Ich meld mich. Und dann hörst du nie wieder was von ihm.",
         "Bei uns wartet keiner auf seinen Anruf. Sobald wir ihn nach dem Training als erschienen abhaken, bekommt er eine Minute später eine WhatsApp: Wie hat dir das Training gefallen?",
@@ -117,8 +62,8 @@
     },
     {
       "id": "r96-klickweg",
-      "group": "DT-Funktionen · Dreh 04.12. (nach R91–R93)",
-      "label": "R96 · Klickweg (nicht sprechen) · Laptop, nur Testschule2",
+      "group": "Dreh 04.12. · 2 · Funktionen R96–R97",
+      "label": "R96 · Klickweg · NICHT SPRECHEN · Laptop, nur Testschule2",
       "target": 0,
       "paragraphs": [
         "Nicht sprechen. Erst R96 mit dem Handy sprechen, dann am Laptop diesen Weg aufnehmen. Cap im Studio-Modus, nur Testschule2. Langsam klicken, jedes Bild 3 bis 4 Sekunden stehen lassen.",
@@ -132,8 +77,8 @@
     },
     {
       "id": "r97",
-      "group": "DT-Funktionen · Dreh 04.12. (nach R91–R93)",
-      "label": "R97 · Funktion 2/2 · Kurs voll, und der Interessent bleibt trotzdem (Kandidat ab Mo 14.12.)",
+      "group": "Dreh 04.12. · 2 · Funktionen R96–R97",
+      "label": "R97 · geplant Di 15.12. 21:00 · Kurs voll, und der Interessent bleibt trotzdem",
       "paragraphs": [
         "Das kennst du. Dein Kurs ist voll. Der Interessent findet auf der Buchungsseite keinen freien Termin. Und dann trainiert er woanders.",
         "Bei uns ist er dann nicht weg. Er sieht: Alle Termine sind vergeben. Und darunter einen Knopf: Benachrichtigt mich, sobald ein Termin frei ist. Ein Klick, und er steht auf der Liste.",
@@ -146,8 +91,8 @@
     },
     {
       "id": "r97-klickweg",
-      "group": "DT-Funktionen · Dreh 04.12. (nach R91–R93)",
-      "label": "R97 · Klickweg (nicht sprechen) · Laptop, nur Testschule2",
+      "group": "Dreh 04.12. · 2 · Funktionen R96–R97",
+      "label": "R97 · Klickweg · NICHT SPRECHEN · Laptop, nur Testschule2",
       "target": 0,
       "paragraphs": [
         "Nicht sprechen. Erst R97 mit dem Handy sprechen, dann am Laptop diesen Weg aufnehmen. Cap im Studio-Modus, nur Testschule2. Claude hat den Kurs MMA für die nächsten 10 Tage voll gemacht und den Weg in der Nacht bis zum Ende durchgespielt (Testdaten, werden nach dem Dreh zurückgebaut).",
@@ -161,9 +106,36 @@
       ]
     },
     {
+      "id": "r94",
+      "group": "Dreh 04.12. · 3 · Thailand-Nachdreh, wenn Zeit",
+      "label": "R94 · noch ohne Termin · Thailand-Trailer: Darum mache ich diese Serie (nur vor Ort)",
+      "target": 38,
+      "paragraphs": [
+        "Ich bin gerade in Thailand. Und ich mache hier etwas, das ich so noch nirgends gesehen habe.",
+        "Ich vergleiche, wie eine Kampfsportschule in Deutschland läuft und wie ein Gym in Thailand läuft. Nicht das Training. Das Geschäft dahinter.",
+        "Dafür rede ich mit Trainern und mit Gym-Inhabern. Wer kommt hierher? Warum kommen die Leute wieder, obwohl keiner einen Vertrag hat? Und wovon lebt so ein Gym?",
+        "Am Ende sage ich euch, was eine Schule in Deutschland davon übernehmen kann. Und was nicht.",
+        "Folg mir, damit du keine Folge verpasst."
+      ]
+    },
+    {
+      "id": "r95",
+      "group": "Dreh 04.12. · 3 · Thailand-Nachdreh, wenn Zeit",
+      "label": "R95 · noch ohne Termin · Thailand: Hier ist Muay Thai mehr als Fußball (nur vor Ort)",
+      "target": 66,
+      "paragraphs": [
+        "Hier in Thailand ist Muay Thai mehr als Fußball.",
+        "Überall gibt es Stadien, überall wird trainiert. Und Menschen aus der ganzen Welt fliegen hierher, nur wegen des Kampfsports.",
+        "Dazu kommt das ganze Drumherum. Das Essen, die Leute, die gut drauf sind. Der Sport gehört hier einfach zum Leben.",
+        "Aber die Leute gehen nicht in irgendein Gym. Sie kommen immer wieder dahin, wo man sie gut auffängt. Wo die Trainer nett sind, wo die Community passt und wo man jemanden hat, an den man sich wenden kann. Viele Deutsche suchen sich hier gezielt ein Gym, in dem jemand Deutsch spricht.",
+        "Und genau das ist bei uns in Deutschland nicht anders. Ein guter Trainer allein reicht nicht. Wenn du gut trainierst, nett zu den Leuten bist, den Spirit rüberbringst und das Ganze auch gut verkaufst, dann hast du ein Produkt, das auch in Deutschland funktioniert.",
+        "Und wie das System aus meiner eigenen Schule bei dir funktionieren kann: Geh auf dojotrust.de und überzeug dich selbst."
+      ]
+    },
+    {
       "id": "r88",
-      "group": "Geparkt · Thailand-Serie",
-      "label": "R88 · Nächster Dreh 9/9 · Thailand 3: Warum ich das hier selbst mitmache · GERÜST, Reserve",
+      "group": "Geparkt · Thailand-Serie (wartet auf Interviews)",
+      "label": "R88 · Reserve · Thailand 3: Warum ich das hier selbst mitmache · GERÜST",
       "target": 35,
       "paragraphs": [
         "[GERÜST · Wortlaut nach dem ersten Gym-Besuch] Warum ich hier in Thailand selbst auf der Matte stehe.",
@@ -175,8 +147,8 @@
     },
     {
       "id": "r89",
-      "group": "Geparkt · Thailand-Serie",
-      "label": "R89 · Zweiter Dreh 1/5 · Thailand 4: Kleines Gym gegen großen Betrieb · GERÜST, Reserve",
+      "group": "Geparkt · Thailand-Serie (wartet auf Interviews)",
+      "label": "R89 · Reserve · Thailand 4: Kleines Gym gegen großen Betrieb · GERÜST",
       "target": 35,
       "paragraphs": [
         "[GERÜST · Wortlaut nach dem Besuch im großen Gym] Kleines Gym gegen großen Betrieb.",
@@ -188,8 +160,8 @@
     },
     {
       "id": "r90",
-      "group": "Geparkt · Thailand-Serie",
-      "label": "R90 · Zweiter Dreh 2/5 · Thailand 5: Drei Dinge, die ich mitnehme · GERÜST, Abbinder der Serie",
+      "group": "Geparkt · Thailand-Serie (wartet auf Interviews)",
+      "label": "R90 · Kandidat ab Mi 16.12. · Thailand 5: Drei Dinge, die ich mitnehme · GERÜST",
       "target": 40,
       "paragraphs": [
         "[GERÜST · Wortlaut nach den Gym-Terminen] Drei Dinge, die ich aus Thailand für meine Schule mitnehme.",
@@ -216,6 +188,34 @@
         "8 · Zehn Sekunden ruhig in die Kamera schauen, ohne zu reden. Darüber kommen später Kundenzitate.",
         "9 · Leere Halle, Matte, Licht. Zehn Sekunden Stimmung.",
         "10 · Du schreibst Zahlen auf einen Block oder ein Whiteboard."
+      ]
+    },
+    {
+      "id": "r81",
+      "group": "Archiv · schon gedreht",
+      "label": "R81 · Thailand 1: Ein Gym in Thailand rechnet ganz anders (Nachdreh 28.11. · lief Mo 30.11.)",
+      "target": 65,
+      "paragraphs": [
+        "Ich bin gerade in Thailand. Und ich schaue mir an, wie Kampfsportschulen am anderen Ende der Welt ihren Betrieb führen.",
+        "Erste Erkenntnis: Das ist ein ganz anderes Geschäft. Die Gyms hier leben von Touristen. Sie verkaufen Monatspakete oder einzelne Trainings. Feste Mitglieder wie bei uns gibt es nicht.",
+        "Die Monatspreise sind fast auf europäischem Niveau. Die Trainer werden nach thailändischem Niveau bezahlt. Und weil alles offen ist und es immer warm ist, kostet der Betrieb fast nichts. Keine Heizung, kaum Nebenkosten.",
+        "Das kann eine Schule in Deutschland nicht kopieren. Bei uns kosten Halle, Heizung und Trainer deutsches Geld. Darum leben wir von Mitgliedern, die Jahre bleiben.",
+        "Was ich hier noch sehe, zeige ich euch die nächsten Wochen. Und wie das System aus meiner eigenen Schule bei dir funktionieren kann: Geh auf dojotrust.de und überzeug dich selbst."
+      ]
+    },
+    {
+      "id": "r86",
+      "group": "Archiv · schon gedreht",
+      "label": "R86 · Thailand 2: Ein Gym ohne Mitglieder, bezahlt wird bar (Nachdreh 28.11. · läuft Mo 07.12.)",
+      "target": 76,
+      "paragraphs": [
+        "Wie verwaltet ein Gym in Thailand seine Mitglieder? Gar nicht. Es gibt keine.",
+        "Hier trainieren Touristen. Bezahlt wird bar, Hand auf Hand, für einen Monat oder ein einzelnes Training. Bürokratie gibt es kaum. Die Teams sind loyal und zufrieden mit dem, was sie haben.",
+        "Das hat zwei Seiten: weniger Stress, aber auch kaum etwas, das man nachvollziehen kann. Wo es hakt, kann dir hier keiner richtig sagen. Weil keiner darauf schaut.",
+        "Auch die Probleme sind andere als bei uns. Die Gyms leben von der Saison, die Preise ändern sich mit der Saison, und alles hängt daran, dass Touristen kommen.",
+        "Und die Touristen kommen immer wieder, weil man hier nett zu ihnen ist. Wer freundlich ist, bekommt neue Kunden.",
+        "Das gilt bei uns genauso. Mach das Probetraining gut, sei freundlich, berate ordentlich. Dann verdienst du auch dein Geld.",
+        "Und wenn du bei dir nachvollziehen willst, wo es hakt: Schau dir auf dojotrust.de an, wie wir das in meiner Schule machen."
       ]
     },
     {

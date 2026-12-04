@@ -342,7 +342,8 @@ function groupOf(s){
 }
 function buildChips(){
   var want=load("pick","");
-  if(want){for(var i=0;i<S.data.scripts.length;i++)if(S.data.scripts[i].id===want){S.idx=i;break}}
+  /* Zuletzt gewählter Text, außer er ist schon gedreht (Archiv): dann oben beim ersten offenen Text starten. */
+  if(want){for(var i=0;i<S.data.scripts.length;i++)if(S.data.scripts[i].id===want&&!/^Archiv/.test(groupOf(S.data.scripts[i]))){S.idx=i;break}}
   if(!(S.idx>=0&&S.idx<S.data.scripts.length))S.idx=0;
   top_.innerHTML="";
   var prev=document.createElement("button");prev.className="step";prev.type="button";prev.id="pickPrev";
