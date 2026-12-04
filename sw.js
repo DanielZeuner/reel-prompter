@@ -1,5 +1,5 @@
 /* Hülle offline halten, Texte immer frisch versuchen. */
-var CACHE = "reel-prompter-v12";
+var CACHE = "reel-prompter-v13";
 var SHELL = [
   "./",
   "./index.html",
