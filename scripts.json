@@ -150,14 +150,13 @@
       "label": "R97 · Klickweg (nicht sprechen) · Laptop, nur Testschule2",
       "target": 0,
       "paragraphs": [
-        "Stand 01:15: Die Vorbereitung „MMA voll“ prüft Claude noch und meldet sich hier bis 05:00. Steht dieser Satz noch da, R97 nur sprechen und den Klickweg auslassen.",
-        "Nicht sprechen. Erst R97 mit dem Handy sprechen, dann am Laptop diesen Weg aufnehmen. Cap im Studio-Modus, nur Testschule2. Claude hat den Kurs MMA bis 11.12. voll gemacht (Testdaten, werden nach dem Dreh zurückgebaut).",
+        "Nicht sprechen. Erst R97 mit dem Handy sprechen, dann am Laptop diesen Weg aufnehmen. Cap im Studio-Modus, nur Testschule2. Claude hat den Kurs MMA für die nächsten 10 Tage voll gemacht und den Weg in der Nacht bis zum Ende durchgespielt (Testdaten, werden nach dem Dreh zurückgebaut).",
         "Textzeile fürs erste Bild, setzt der Schnitt ein: Kurs voll. Interessent weg? Bei uns nicht.",
         "1 · Buchungsseite go.dojotrust.de/book/testschule2 öffnen.",
-        "2 · Kurs MMA wählen. Kontaktdaten: Max Probe, Handy 0171 3920060 (reservierte Testnummer), E-Mail max.probe@example.test. Keine echte Nummer, keine echte Adresse.",
+        "2 · Kontaktdaten: Max Probe, Handy 0171 3920060 (reservierte Testnummer), E-Mail max.probe@example.test. Keine echte Nummer, keine echte Adresse. Dann Kurs MMA wählen.",
         "3 · Die Seite zeigt „Alle Probetrainings-Termine … sind bereits vergeben“. Kurz stehen lassen, dann den Knopf „Benachrichtigt mich, sobald ein Termin frei ist“ drücken. Bestätigung stehen lassen.",
-        "4 · app.dojotrust.de, Schule Testschule2, Seitenleiste Wartelisten. Oben bei den Vormerkungen steht Max Probe unter MMA. Stehen lassen.",
-        "5 · Nur wenn Zeit ist: Kalender, Montag 07.12., Probetraining „Kalenderprobe Vorher“ öffnen und absagen. Nach spätestens 15 Minuten steht am 07.12. „1 reserviert“, im Profil von Max Probe „Platz reserviert bis …“. Vor 8 Uhr geht keine SMS raus.",
+        "4 · app.dojotrust.de (Testschule2 ist in Chrome schon gewählt), Seitenleiste Wartelisten. Dort steht Max Probe als Vormerkung unter MMA. Stehen lassen.",
+        "5 · Nur wenn Zeit ist: Kalender, eine Woche weiter, Montag 07.12., Probetraining „Kalenderprobe Vorher“ öffnen und absagen. Der Alarm prüft zur vollen Viertelstunde (:00, :15, :30, :45). Danach steht im Kalender am 07.12. die Karte „Reserviert · Max Probe · MMA“ und im Profil von Max Probe „Platz reserviert für Mo. 07.12.“. Vor 8 Uhr geht keine SMS raus.",
         "Fertig. Claude räumt Max Probe und die Testtermine danach weg."
       ]
     },
