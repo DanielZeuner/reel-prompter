@@ -1,30 +1,17 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-10",
   "scripts": [
     {
-      "id": "r94",
-      "group": "Als Nächstes · Thailand-Nachdreh R94/R95 (nur vor Ort, Rückflug Sa 05.12.)",
-      "label": "R94 · noch ohne Termin · Thailand-Trailer: Darum mache ich diese Serie (nur vor Ort)",
-      "target": 38,
-      "paragraphs": [
-        "Ich bin gerade in Thailand. Und ich mache hier etwas, das ich so noch nirgends gesehen habe.",
-        "Ich vergleiche, wie eine Kampfsportschule in Deutschland läuft und wie ein Gym in Thailand läuft. Nicht das Training. Das Geschäft dahinter.",
-        "Dafür rede ich mit Trainern und mit Gym-Inhabern. Wer kommt hierher? Warum kommen die Leute wieder, obwohl keiner einen Vertrag hat? Und wovon lebt so ein Gym?",
-        "Am Ende sage ich euch, was eine Schule in Deutschland davon übernehmen kann. Und was nicht.",
-        "Folg mir, damit du keine Folge verpasst."
-      ]
-    },
-    {
       "id": "r95",
-      "group": "Als Nächstes · Thailand-Nachdreh R94/R95 (nur vor Ort, Rückflug Sa 05.12.)",
-      "label": "R95 · noch ohne Termin · Thailand: Hier ist Muay Thai mehr als Fußball (nur vor Ort)",
+      "group": "Als Nächstes · Dreh bis Sa 12.12. (Erfurt)",
+      "label": "R95 · Mi 16.12. 21:00 · In Thailand ist Muay Thai mehr als Fußball (Rückblick)",
       "target": 66,
       "paragraphs": [
-        "Hier in Thailand ist Muay Thai mehr als Fußball.",
-        "Überall gibt es Stadien, überall wird trainiert. Und Menschen aus der ganzen Welt fliegen hierher, nur wegen des Kampfsports.",
-        "Dazu kommt das ganze Drumherum. Das Essen, die Leute, die gut drauf sind. Der Sport gehört hier einfach zum Leben.",
-        "Aber die Leute gehen nicht in irgendein Gym. Sie kommen immer wieder dahin, wo man sie gut auffängt. Wo die Trainer nett sind, wo die Community passt und wo man jemanden hat, an den man sich wenden kann. Viele Deutsche suchen sich hier gezielt ein Gym, in dem jemand Deutsch spricht.",
-        "Und genau das ist bei uns in Deutschland nicht anders. Ein guter Trainer allein reicht nicht. Wenn du gut trainierst, nett zu den Leuten bist, den Spirit rüberbringst und das Ganze auch gut verkaufst, dann hast du ein Produkt, das auch in Deutschland funktioniert.",
+        "Ich bin gerade aus Thailand zurück. Und dort ist Muay Thai mehr als Fußball.",
+        "Überall gibt es Stadien, überall wird trainiert. Und Menschen aus der ganzen Welt fliegen hin, nur wegen des Kampfsports.",
+        "Dazu kommt das ganze Drumherum. Das Essen, die Leute, die gut drauf sind. Der Sport gehört dort einfach zum Leben.",
+        "Aber die Leute gehen nicht in irgendein Gym. Sie kommen immer wieder dahin, wo man sie gut auffängt. Wo die Trainer nett sind, wo die Community passt und wo man jemanden hat, an den man sich wenden kann. Viele Deutsche suchen sich dort gezielt ein Gym, in dem jemand Deutsch spricht.",
+        "Und genau das ist bei uns in Deutschland nicht anders. Ein guter Trainer allein reicht nicht. Wenn du gut trainierst, nett zu den Leuten bist, den Spirit rüberbringst und das Ganze auch gut verkaufst, dann hast du ein Produkt, das auch hier funktioniert.",
         "Und wie das System aus meiner eigenen Schule bei dir funktionieren kann: Geh auf dojotrust.de und überzeug dich selbst."
       ]
     },
@@ -1588,6 +1575,19 @@
         "Wie im Wettkampf: Wenn Trainer, Co-Trainer und Kämpfer sich zusammen gut vorbereiten, liefern sie ab. Nicht einmal, sondern immer wieder.",
         "Und das ohne Druck. Du sollst dich nicht wie ein Vertreter fühlen. Wenn die Leute dir vertrauen, ist der Rest gutes Training.",
         "——— ENDE · 3 Sekunden ruhig stehen bleiben ———"
+      ]
+    },
+    {
+      "id": "r94",
+      "group": "Archiv · gestrichen",
+      "label": "R94 · Thailand-Trailer: Darum mache ich diese Serie (gestrichen 07.12., nicht drehen)",
+      "target": 38,
+      "paragraphs": [
+        "Ich bin gerade in Thailand. Und ich mache hier etwas, das ich so noch nirgends gesehen habe.",
+        "Ich vergleiche, wie eine Kampfsportschule in Deutschland läuft und wie ein Gym in Thailand läuft. Nicht das Training. Das Geschäft dahinter.",
+        "Dafür rede ich mit Trainern und mit Gym-Inhabern. Wer kommt hierher? Warum kommen die Leute wieder, obwohl keiner einen Vertrag hat? Und wovon lebt so ein Gym?",
+        "Am Ende sage ich euch, was eine Schule in Deutschland davon übernehmen kann. Und was nicht.",
+        "Folg mir, damit du keine Folge verpasst."
       ]
     }
   ]
