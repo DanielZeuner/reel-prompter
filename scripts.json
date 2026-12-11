@@ -44,6 +44,33 @@
       ]
     },
     {
+      "id": "r100a",
+      "group": "Als Nächstes · Dreh Sa",
+      "label": "R100 · Sendetermin offen · Variante A (Empfehlung) · Ein Nein ist ein Ergebnis",
+      "target": 60,
+      "paragraphs": [
+        "Ein Nein ist ein Ergebnis. „Ich melde mich“ nicht.",
+        "Heute übe ich mit dem Beraterteam eines Gyms, das ich berate. Einen ganzen Tag Rollenspiel, und es gibt nur ein Ziel: Niemand geht nach dem Probetraining ohne Ergebnis.",
+        "Ergebnis heißt: Er wird Mitglied. Oder er hat einen festen Termin vor Ort, mit Datum. Oder er sagt klar Nein, und du weißt, warum.",
+        "Kein Ergebnis ist: „Ich melde mich.“ Und auch kein zweites Probetraining irgendwann.",
+        "Ein Nein mit Grund hilft dir. Du weißt, woran es lag, und machst es beim Nächsten besser. Ein Vielleicht hilft keinem. Es steht auf deiner Liste und wird jeden Tag kälter.",
+        "Schau diese Woche nach jedem Probetraining hin: Welches der drei Ergebnisse war es? Und wie oft war es keins?"
+      ]
+    },
+    {
+      "id": "r100b",
+      "group": "Als Nächstes · Dreh Sa",
+      "label": "R100 · Sendetermin offen · Variante B · Sätze, die Mitglieder kosten",
+      "target": 60,
+      "paragraphs": [
+        "Manche Verkaufssätze bringen dir die Unterschrift. Und kosten dich später das Mitglied.",
+        "„Was ich jetzt von dir brauche, ist eine Entscheidung.“ Oder: „Stell dir vor, wie du in zehn Jahren aussiehst, wenn du nichts änderst.“",
+        "Solche Sätze lernt man in Verkaufsschulungen. Im Gespräch funktionieren sie. Nur wer unter Druck unterschreibt, kommt danach oft nicht mehr. Und irgendwann kündigt er.",
+        "Heute übe ich mit dem Beraterteam eines Gyms, das ich berate. Diese Sätze üben wir nicht. Wir fragen nach dem Ziel, bevor wir über den Preis reden. Wir fragen, was ihn noch abhält, und ob das das Einzige ist. Und am Ende bieten wir den Anfang an, ohne Druck.",
+        "Hör dir diese Woche an, mit welchem Satz dein Team abschließt. Macht er Druck, streich ihn."
+      ]
+    },
+    {
       "id": "r88",
       "group": "Geparkt · Thailand-Serie (wartet auf Interviews)",
       "label": "R88 · Reserve · Thailand 3: Warum ich das hier selbst mitmache · GERÜST",
