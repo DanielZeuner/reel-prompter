@@ -2,48 +2,6 @@
   "updated": "2026-12-11",
   "scripts": [
     {
-      "id": "r95",
-      "group": "Als Nächstes · Dreh bis Mo 14.12.",
-      "label": "R95 · Mi 16.12. 21:00 · In Thailand ist Muay Thai mehr als Fußball (Rückblick)",
-      "target": 80,
-      "paragraphs": [
-        "Ich bin gerade aus Thailand zurück. Und dort ist Muay Thai mehr als Fußball.",
-        "Überall gibt es Stadien, überall wird trainiert. Und Menschen aus der ganzen Welt fliegen hin, nur wegen des Kampfsports.",
-        "Dazu kommt das ganze Drumherum. Das Essen, die Leute, die gut drauf sind. Der Sport gehört dort einfach zum Leben.",
-        "Aber die Leute gehen nicht in irgendein Gym. Sie kommen immer wieder dahin, wo man sie gut auffängt. Wo die Trainer nett sind, wo die Community passt und wo man jemanden hat, an den man sich wenden kann. Viele Deutsche suchen sich dort gezielt ein Gym, in dem jemand Deutsch spricht.",
-        "Und genau das ist bei uns in Deutschland nicht anders. Ein guter Trainer allein reicht nicht. Wenn du gut trainierst, nett zu den Leuten bist, den Spirit rüberbringst und das Ganze auch gut verkaufst, dann hast du ein Produkt, das auch hier funktioniert.",
-        "Und wie das System aus meiner eigenen Schule bei dir funktionieren kann: Geh auf dojotrust.de und überzeug dich selbst."
-      ]
-    },
-    {
-      "id": "r98",
-      "group": "Als Nächstes · Dreh bis Mo 14.12.",
-      "label": "R98 · Do 17.12. 21:00 · Doppelte Prämie erst, wenn du Laura überzeugt hast",
-      "target": 79,
-      "paragraphs": [
-        "Bei uns bekommt ein Berater die doppelte Prämie pro Abschluss erst, wenn er Laura überzeugt hat. Laura ist eine KI.",
-        "Laura ist achtunddreißig und hat drei Fitnessstudio-Verträge hinter sich. Nach dem Probetraining sagt sie: Vierundzwanzig Monate? Das ist mir zu lang.",
-        "Was sie nicht sagt: Sie hat Angst, wieder aufzuhören und dann zu zahlen, ohne hinzugehen. Das findet nur, wer nachfragt.",
-        "Unser Team ruft Laura am Handy an. Im Dienst, wenn am Empfang Ruhe ist. Die Übungszeit ist Arbeitszeit, und Fehler sind ausdrücklich erwünscht. Nach dem Gespräch sagt sie dir, was gut war und was du beim nächsten Mal anders machst.",
-        "Die höhere Prämie gibt es erst, wenn du das ganze Gespräch mit ihr zweimal hintereinander sauber geführt hast. Und selbst dann entscheidet nicht die KI über das Geld. Ein Mensch liest die Gespräche und gibt frei.",
-        "Du brauchst dafür keine KI. Schreib die drei Einwände auf, die du am häufigsten hörst, und lass dein Team sie diese Woche gegenseitig spielen. Bevor der Januar kommt."
-      ]
-    },
-    {
-      "id": "r99",
-      "group": "Als Nächstes · Dreh bis Mo 14.12.",
-      "label": "R99 · Fr 18.12. 13:00 · Bei uns kann keiner herunterstufen",
-      "target": 57,
-      "paragraphs": [
-        "Bei uns kann keiner herunterstufen.",
-        "Von einem Kurs auf alle Kurse wechseln geht jederzeit. Auf eine längere Laufzeit auch. Zurück geht beides nicht.",
-        "Wer runter will, hat fast nie ein Preisproblem. Er kommt seltener, weil die Zeit fehlt oder die Lust. Ein kleinerer Tarif löst das nicht. Er ist meistens der erste Schritt zur Kündigung.",
-        "Darum reden wir über den Grund und nicht über den Preis. Wann warst du zuletzt da? Was ist dazwischengekommen? Welcher Tag passt dir wirklich?",
-        "Und wenn einer gerade gar nicht kann, stellen wir die Mitgliedschaft ruhend. Die Zeit hängt hinten dran, und er bleibt bei uns.",
-        "Schau diese Woche, wer bei dir seltener kommt, und sprich ihn an, bevor er nach einem kleineren Tarif fragt."
-      ]
-    },
-    {
       "id": "r100",
       "group": "Als Nächstes · Dreh Sa",
       "label": "R100 · Sendetermin offen · Ein Nein ist ein Ergebnis",
@@ -113,6 +71,48 @@
         "8 · Zehn Sekunden ruhig in die Kamera schauen, ohne zu reden. Darüber kommen später Kundenzitate.",
         "9 · Leere Halle, Matte, Licht. Zehn Sekunden Stimmung.",
         "10 · Du schreibst Zahlen auf einen Block oder ein Whiteboard."
+      ]
+    },
+    {
+      "id": "r95",
+      "group": "Archiv · schon gedreht",
+      "label": "R95 · In Thailand ist Muay Thai mehr als Fußball (Rückblick) (Dreh Fr 11.12. · Mi 16.12. 21:00 · gedreht)",
+      "target": 80,
+      "paragraphs": [
+        "Ich bin gerade aus Thailand zurück. Und dort ist Muay Thai mehr als Fußball.",
+        "Überall gibt es Stadien, überall wird trainiert. Und Menschen aus der ganzen Welt fliegen hin, nur wegen des Kampfsports.",
+        "Dazu kommt das ganze Drumherum. Das Essen, die Leute, die gut drauf sind. Der Sport gehört dort einfach zum Leben.",
+        "Aber die Leute gehen nicht in irgendein Gym. Sie kommen immer wieder dahin, wo man sie gut auffängt. Wo die Trainer nett sind, wo die Community passt und wo man jemanden hat, an den man sich wenden kann. Viele Deutsche suchen sich dort gezielt ein Gym, in dem jemand Deutsch spricht.",
+        "Und genau das ist bei uns in Deutschland nicht anders. Ein guter Trainer allein reicht nicht. Wenn du gut trainierst, nett zu den Leuten bist, den Spirit rüberbringst und das Ganze auch gut verkaufst, dann hast du ein Produkt, das auch hier funktioniert.",
+        "Und wie das System aus meiner eigenen Schule bei dir funktionieren kann: Geh auf dojotrust.de und überzeug dich selbst."
+      ]
+    },
+    {
+      "id": "r98",
+      "group": "Archiv · schon gedreht",
+      "label": "R98 · Doppelte Prämie erst, wenn du Laura überzeugt hast (Dreh Fr 11.12. · Do 17.12. 21:00 · gedreht)",
+      "target": 79,
+      "paragraphs": [
+        "Bei uns bekommt ein Berater die doppelte Prämie pro Abschluss erst, wenn er Laura überzeugt hat. Laura ist eine KI.",
+        "Laura ist achtunddreißig und hat drei Fitnessstudio-Verträge hinter sich. Nach dem Probetraining sagt sie: Vierundzwanzig Monate? Das ist mir zu lang.",
+        "Was sie nicht sagt: Sie hat Angst, wieder aufzuhören und dann zu zahlen, ohne hinzugehen. Das findet nur, wer nachfragt.",
+        "Unser Team ruft Laura am Handy an. Im Dienst, wenn am Empfang Ruhe ist. Die Übungszeit ist Arbeitszeit, und Fehler sind ausdrücklich erwünscht. Nach dem Gespräch sagt sie dir, was gut war und was du beim nächsten Mal anders machst.",
+        "Die höhere Prämie gibt es erst, wenn du das ganze Gespräch mit ihr zweimal hintereinander sauber geführt hast. Und selbst dann entscheidet nicht die KI über das Geld. Ein Mensch liest die Gespräche und gibt frei.",
+        "Du brauchst dafür keine KI. Schreib die drei Einwände auf, die du am häufigsten hörst, und lass dein Team sie diese Woche gegenseitig spielen. Bevor der Januar kommt."
+      ]
+    },
+    {
+      "id": "r99",
+      "group": "Archiv · schon gedreht",
+      "label": "R99 · Bei uns kann keiner herunterstufen (Dreh Fr 11.12. · Fr 18.12. 13:00 · gedreht)",
+      "target": 57,
+      "paragraphs": [
+        "Bei uns kann keiner herunterstufen.",
+        "Von einem Kurs auf alle Kurse wechseln geht jederzeit. Auf eine längere Laufzeit auch. Zurück geht beides nicht.",
+        "Wer runter will, hat fast nie ein Preisproblem. Er kommt seltener, weil die Zeit fehlt oder die Lust. Ein kleinerer Tarif löst das nicht. Er ist meistens der erste Schritt zur Kündigung.",
+        "Darum reden wir über den Grund und nicht über den Preis. Wann warst du zuletzt da? Was ist dazwischengekommen? Welcher Tag passt dir wirklich?",
+        "Und wenn einer gerade gar nicht kann, stellen wir die Mitgliedschaft ruhend. Die Zeit hängt hinten dran, und er bleibt bei uns.",
+        "Schau diese Woche, wer bei dir seltener kommt, und sprich ihn an, bevor er nach einem kleineren Tarif fragt."
       ]
     },
     {
