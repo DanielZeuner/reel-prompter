@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "scripts": [
     {
       "id": "r95",
-      "group": "Als Nächstes · Dreh bis Sa 12.12. (Erfurt)",
+      "group": "Als Nächstes · Dreh bis Mo 14.12.",
       "label": "R95 · Mi 16.12. 21:00 · In Thailand ist Muay Thai mehr als Fußball (Rückblick)",
-      "target": 66,
+      "target": 80,
       "paragraphs": [
         "Ich bin gerade aus Thailand zurück. Und dort ist Muay Thai mehr als Fußball.",
         "Überall gibt es Stadien, überall wird trainiert. Und Menschen aus der ganzen Welt fliegen hin, nur wegen des Kampfsports.",
@@ -17,7 +17,7 @@
     },
     {
       "id": "r98",
-      "group": "Als Nächstes · Dreh bis Sa 12.12. (Erfurt)",
+      "group": "Als Nächstes · Dreh bis Mo 14.12.",
       "label": "R98 · Do 17.12. 21:00 · Doppelte Prämie erst, wenn du Laura überzeugt hast",
       "target": 79,
       "paragraphs": [
@@ -31,7 +31,7 @@
     },
     {
       "id": "r99",
-      "group": "Als Nächstes · Dreh bis Sa 12.12. (Erfurt)",
+      "group": "Als Nächstes · Dreh bis Mo 14.12.",
       "label": "R99 · Fr 18.12. 13:00 · Bei uns kann keiner herunterstufen",
       "target": 57,
       "paragraphs": [
