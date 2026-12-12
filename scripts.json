@@ -1,6 +1,51 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "scripts": [
+    {
+      "id": "nl-danke-erw",
+      "group": "Als Nächstes · Next Level Dankesvideo Sa",
+      "label": "NL Danke 1/2 · Erwachsene · Anka spricht (Dankeseite Next Level, Dreh Sa 12.12.)",
+      "target": 44,
+      "paragraphs": [
+        "Hi, ich bin Anka von Next Level. Schön, dass du dein Probetraining gebucht hast!",
+        "Komm bitte 15 Minuten vorher, dann zeigen wir dir alles und stellen dich deinem Trainer vor.",
+        "Bring Sportsachen, Schlappen und etwas zu trinken mit. Und 10 Euro in bar, das ist unser Wertschätzungsbeitrag.",
+        "Nach dem Training setzen wir uns zehn Minuten zusammen und zeigen dir, wie es bei uns weitergeht.",
+        "Ach, und falls du noch keine 18 bist: Bring bitte Mama oder Papa mit. Ohne sie können wir dich leider nicht mittrainieren lassen.",
+        "Wir freuen uns auf dich!"
+      ]
+    },
+    {
+      "id": "nl-danke-eltern",
+      "group": "Als Nächstes · Next Level Dankesvideo Sa",
+      "label": "NL Danke 2/2 · Eltern · Anka spricht (Dankeseite Next Level, Dreh Sa 12.12.)",
+      "target": 41,
+      "paragraphs": [
+        "Hi, ich bin Anka von Next Level. Schön, dass ihr ein Probetraining für euer Kind gebucht habt! Euer Kind muss nichts können.",
+        "Eine Bitte vorab: Kinder kommen bei uns immer mit Mama oder Papa, und ihr bleibt bis nach dem Training dabei.",
+        "Kommt 15 Minuten vorher. Packt Sportsachen, Schlappen und etwas zu trinken ein, und bringt 10 Euro in bar mit, das ist unser Wertschätzungsbeitrag.",
+        "Danach setzen wir uns zehn Minuten zusammen und zeigen euch, wie es bei uns weitergeht.",
+        "Wir freuen uns auf euch!"
+      ]
+    },
+    {
+      "id": "nl-danke-broll",
+      "group": "Als Nächstes · Next Level Dankesvideo Sa",
+      "label": "NL Danke B-Roll · NICHT SPRECHEN, nur abhaken (hochkant, je 3 bis 5 Sekunden)",
+      "target": 0,
+      "paragraphs": [
+        "Kinder nie erkennbar: nur Hände, Füße, Rücken, Gürtel. Keine Interessenten im Bild, nur Team und Mitglieder, die zugestimmt haben.",
+        "1. Anka frontal, Francesco daneben, beide lächeln (Anfang und Schluss).",
+        "2. Eingang und Empfang, jemand vom Team begrüßt per Handschlag.",
+        "3. Gang über die Trainingsflächen, Kraftbereich im Vorbeigehen.",
+        "4. Trainer erklärt einem Mitglied eine Technik, Nahaufnahme Hände.",
+        "5. Sporttasche auf der Bank: Shirt, Schlappen, Trinkflasche. Dazu eine Kindertasche mit kleiner Flasche.",
+        "6. Beratungsraum: zwei Personen nebeneinander am Bildschirm, von hinten.",
+        "7. Elternteil und Kind von hinten am Eingang, Hand in Hand. Bank am Mattenrand, wo Eltern zuschauen.",
+        "8. Kinderkurs: Füße in einer Reihe, Aufwärmen von hinten, Gürtel binden, Abklatschen mit der Trainerhand.",
+        "9. Erwachsene auf der Matte winken oder klatschen ab."
+      ]
+    },
     {
       "id": "r100",
       "group": "Als Nächstes · Dreh Sa",
