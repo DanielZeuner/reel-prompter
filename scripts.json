@@ -3,34 +3,46 @@
   "scripts": [
     {
       "id": "nl-danke-erw",
-      "group": "Als Nächstes · Next Level Dankesvideo Sa",
-      "label": "NL Danke 1/2 · Erwachsene · Anka spricht (Dankeseite Next Level, Dreh Sa 12.12.)",
-      "target": 44,
+      "group": "Als Nächstes · Next Level Dankesvideo (Woche ab 14.12.)",
+      "label": "NL Danke 1/2 · Erwachsene · Anka spricht (Dankeseite Next Level, Wortlaut Workshop 12.12., Dreh Woche ab 14.12.)",
+      "target": 48,
       "paragraphs": [
         "Hi, ich bin Anka von Next Level. Schön, dass du dein Probetraining gebucht hast!",
-        "Komm bitte 15 Minuten vorher, dann zeigen wir dir alles und stellen dich deinem Trainer vor.",
-        "Bring Sportsachen, Schlappen und etwas zu trinken mit. Und 10 Euro in bar, das ist unser Wertschätzungsbeitrag.",
-        "Nach dem Training setzen wir uns zehn Minuten zusammen und zeigen dir, wie es bei uns weitergeht.",
+        "Komm unbedingt 15 Minuten vorher. Dann zeigen wir dir alles und stellen dich deinem Trainer vor.",
+        "Bring deine Sporttasche mit: Sportsachen, Schlappen und was zu trinken. Und vergiss bitte die 10 Euro in bar nicht, das ist unser Wertschätzungsbeitrag.",
+        "Nach dem Training setzen wir uns noch zehn Minuten zusammen und zeigen dir, wie es bei uns weitergeht.",
         "Ach, und falls du noch keine 18 bist: Bring bitte Mama oder Papa mit. Ohne sie können wir dich leider nicht mittrainieren lassen.",
-        "Wir freuen uns auf dich!"
+        "Wir freuen uns auf dich, bis dann!"
       ]
     },
     {
       "id": "nl-danke-eltern",
-      "group": "Als Nächstes · Next Level Dankesvideo Sa",
-      "label": "NL Danke 2/2 · Eltern · Anka spricht (Dankeseite Next Level, Dreh Sa 12.12.)",
-      "target": 41,
+      "group": "Als Nächstes · Next Level Dankesvideo (Woche ab 14.12.)",
+      "label": "NL Danke 2/2 · Eltern · Anka spricht (Dankeseite Next Level, Wortlaut Workshop 12.12., Dreh Woche ab 14.12.)",
+      "target": 46,
       "paragraphs": [
         "Hi, ich bin Anka von Next Level. Schön, dass ihr ein Probetraining für euer Kind gebucht habt! Euer Kind muss nichts können.",
         "Eine Bitte vorab: Kinder kommen bei uns immer mit Mama oder Papa, und ihr bleibt bis nach dem Training dabei.",
-        "Kommt 15 Minuten vorher. Packt Sportsachen, Schlappen und etwas zu trinken ein, und bringt 10 Euro in bar mit, das ist unser Wertschätzungsbeitrag.",
-        "Danach setzen wir uns zehn Minuten zusammen und zeigen euch, wie es bei uns weitergeht.",
-        "Wir freuen uns auf euch!"
+        "Kommt unbedingt 15 Minuten vorher. Packt die Sporttasche mit Sportsachen, Schlappen und was zu trinken, und vergesst bitte die 10 Euro in bar nicht, das ist unser Wertschätzungsbeitrag.",
+        "Nach dem Training setzen wir uns noch zehn Minuten zusammen und zeigen euch, wie es bei uns weitergeht.",
+        "Wir freuen uns auf euch, bis dann!"
+      ]
+    },
+    {
+      "id": "nl-danke-francesco",
+      "group": "Als Nächstes · Next Level Dankesvideo (Woche ab 14.12.)",
+      "label": "NL Danke · Francesco als Inhaber · je Fassung zwei Sätze, einzeln aufnehmen",
+      "target": 11,
+      "paragraphs": [
+        "Für das Video an Erwachsene:",
+        "Hi, ich bin Francesco, der Inhaber von Next Level. Schön, dass du dein Probetraining gebucht hast, wir sehen uns auf der Matte!",
+        "Für das Video an Eltern:",
+        "Hi, ich bin Francesco, der Inhaber von Next Level. Schön, dass ihr ein Probetraining für euer Kind gebucht habt, wir sehen uns im Gym!"
       ]
     },
     {
       "id": "nl-danke-broll",
-      "group": "Als Nächstes · Next Level Dankesvideo Sa",
+      "group": "Als Nächstes · Next Level Dankesvideo (Woche ab 14.12.)",
       "label": "NL Danke B-Roll · NICHT SPRECHEN, nur abhaken (hochkant, je 3 bis 5 Sekunden)",
       "target": 0,
       "paragraphs": [
