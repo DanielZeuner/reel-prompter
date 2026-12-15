@@ -601,25 +601,61 @@ function toggleRun(){
 
 /* ── Kamera ─────────────────────────────────────────────── */
 var stream=null, camWanted=false, camBusy=false, camLast=0;
+var camP=null, camSeq=0, camResume=false, relAt=0;
+/* Safari auf dem iPhone liefert still keinen Ton mehr, wenn das Mikro direkt nach dem
+   Abschalten neu angefragt wird (WebKit-Fehler 180748) oder derselbe Strom für eine
+   zweite Aufnahme weiterläuft. Bis 15.12.2026 half dann nur App schließen und neu öffnen.
+   Deshalb: nach jeder Aufnahme alles freigeben, vor dem Neuholen kurz Pause lassen. */
+var CAM_GAP=800;
+
+function freeCam(){
+  camSeq++;camBusy=false;
+  if(stream){stream.getTracks().forEach(function(t){t.stop()});relAt=Date.now()}
+  stream=null;src.srcObject=null;
+}
+/* Während der Durchsicht sind Kamera und Mikro aus: Die nächste Aufnahme bekommt
+   immer einen frischen Strom, und das Abspielen stört kein laufendes Mikro. */
+function pauseCam(){camResume=camResume||camWanted;camWanted=false;freeCam()}
+function resumeCam(){return camResume?startCam():Promise.resolve(false)}
+
+/* Hängt die Anfrage, nach 10 s aufgeben, statt für immer „beschäftigt“ zu bleiben.
+   Ein verspätet gelieferter Strom wird sofort wieder freigegeben. */
+function askMedia(c,seq){
+  return new Promise(function(res,rej){
+    var done=false, to=setTimeout(function(){done=true;rej(new Error("timeout"))},10000);
+    navigator.mediaDevices.getUserMedia(c).then(function(st){
+      clearTimeout(to);
+      if(done||seq!==camSeq){st.getTracks().forEach(function(t){t.stop()});relAt=Date.now();res(null);return}
+      done=true;res(st);
+    },function(e){clearTimeout(to);if(!done){done=true;rej(e)}});
+  });
+}
 
 function startCam(){
   if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){
     toast("Kamera hier nicht verfügbar — läuft als reiner Prompter");return Promise.resolve(false);
   }
-  if(camBusy)return Promise.resolve(false);
-  camBusy=true;camLast=Date.now();camWanted=true;
-  if(stream)stream.getTracks().forEach(function(t){t.stop()});
+  if(camBusy&&camP)return camP;
+  freeCam();
+  camBusy=true;camLast=Date.now();camWanted=true;camResume=false;
+  var seq=camSeq, gap=CAM_GAP-(Date.now()-relAt);
   var q=QUAL.filter(function(x){return x.id===S.qual})[0]||QUAL[0];
   /* Immer die lange Kante anfragen — Safari liefert das Bild ohnehin quer. */
   var want={facingMode:S.facing,
             width:{ideal:Math.round(q.s*16/9)},
             height:{ideal:q.s},
             frameRate:{ideal:30}};
-  return navigator.mediaDevices.getUserMedia({
-    /* Ton ungefiltert: Echo- und Rauschunterdrückung schalten auf dem iPhone eine
-       Sprach-Verarbeitung ein, die leise Silben und Wortenden wegschneidet. */
-    video:want, audio:{echoCancellation:false,noiseSuppression:false,autoGainControl:false,sampleRate:48000}
-  }).then(function(st){
+  function ask(){
+    if(seq!==camSeq)return Promise.resolve(null);
+    return askMedia({
+      /* Ton ungefiltert: Echo- und Rauschunterdrückung schalten auf dem iPhone eine
+         Sprach-Verarbeitung ein, die leise Silben und Wortenden wegschneidet. */
+      video:want, audio:{echoCancellation:false,noiseSuppression:false,autoGainControl:false,sampleRate:48000}
+    },seq);
+  }
+  /* Ohne Wartezeit direkt fragen, damit die Anfrage noch zum Fingertipp gehört. */
+  camP=(gap>0?new Promise(function(r){setTimeout(r,gap)}).then(ask):ask()).then(function(st){
+    if(!st||seq!==camSeq)return false;
     stream=st;src.srcObject=st;src.play().catch(function(){});
     /* Safari beendet den Strom beim Zurückblättern oder Wegschalten still.
        Diese Melder holen ihn zurück, ohne dass die Seite neu geladen werden muss. */
@@ -636,10 +672,12 @@ function startCam(){
     if(!canRecord())toast("Dieser Browser nimmt nicht auf — nimm die Bildschirmaufnahme");
     camBusy=false;return true;
   }).catch(function(){
+    if(seq!==camSeq)return false;
     camBusy=false;shoot.disabled=true;camDead(true);
     toast("Kein Zugriff auf Kamera oder Mikrofon");
     return false;
   });
+  return camP;
 }
 
 function camAlive(){
@@ -660,6 +698,30 @@ function micAlive(){
   if(!stream)return false;
   var a=stream.getAudioTracks()[0];
   return !!(a && a.readyState==="live" && !a.muted && a.enabled);
+}
+function waitMic(ms){
+  return new Promise(function(res){
+    var t0=Date.now();
+    (function poll(){
+      if(micAlive())return res(true);
+      if(!stream||Date.now()-t0>=ms)return res(false);
+      setTimeout(poll,100);
+    })();
+  });
+}
+/* Vor jeder Aufnahme: Ein frisch geholtes Mikro ist auf dem iPhone oft kurz stumm, also bis
+   2,5 s warten. Bleibt es stumm: freigeben, Pause, neu holen, höchstens zweimal (so empfiehlt
+   es WebKit). Erst dann aufgeben — aufgenommen wird weiter nur mit lebendem Mikro. */
+function readyMic(){
+  var tries=0;
+  function attempt(){
+    return (stream&&!camBusy?Promise.resolve(true):startCam()).then(function(){return waitMic(2500)}).then(function(ok){
+      if(ok||++tries>2)return ok;
+      toast("Kein Ton vom Mikrofon, ich hole es neu …");
+      freeCam();camWanted=true;return attempt();
+    });
+  }
+  return attempt();
 }
 function camDead(on){$("camdead").classList.toggle("on",!!on)}
 
@@ -743,12 +805,23 @@ function bitrate(){
   if(px>=1280*720) return 10000000;
   return 6000000;
 }
+var arming=false;
 function startRec(){
-  if(!canRecord()){toast("Aufnahme hier nicht möglich");return}
-  if(!micAlive()){
-    toast("Kein Ton vom Mikrofon. Ich starte Kamera und Mikro neu, dann nochmal auf Aufnahme.");
-    startCam();return;
+  if(S.recording)return;
+  if(arming){toast("Moment, das Mikro startet gerade");return}
+  if(!window.MediaRecorder){toast("Aufnahme hier nicht möglich");return}
+  /* Kein lebendes Mikro: selbst neu holen und danach von allein starten, statt einen
+     zweiten Druck zu verlangen. */
+  if(camBusy||!micAlive()){
+    arming=true;
+    readyMic().then(function(ok){
+      arming=false;
+      if(ok)startRec();
+      else toast("Kein Ton vom Mikrofon. Funkempfänger prüfen. Hilft das nicht: App schließen und neu öffnen.");
+    });
+    return;
   }
+  if(!canRecord()){toast("Aufnahme hier nicht möglich");return}
   micEnded=false;muteAt=0;mutedMs=0;
   micName=(stream.getAudioTracks()[0]||{}).label||"";
   if(S.running||cd>0)stop();
@@ -774,7 +847,7 @@ function startRec(){
     blob=new Blob(chunks,{type:(mr.mimeType||"video/mp4").split(";")[0]});
     takeSec=(Date.now()-startedAt)/1000;
     takeName=(S.data.scripts[S.idx].id||"reel")+"-"+(recRaw?"roh":S.fmt.replace(":","x"));
-    if(blob.size>0){showReview();backupPut()} else toast("Aufnahme war leer");
+    if(blob.size>0){showReview();backupPut()} else {toast("Aufnahme war leer");startCam()}
   };
   S.recording=true;
   shoot.classList.add("rec");shoot.setAttribute("aria-label","Aufnahme stoppen");
@@ -843,6 +916,7 @@ function revWarn(why){
   w.classList.toggle("on",!!why);
 }
 function showReview(){
+  pauseCam();
   saved=false;$("revDrop").textContent="Verwerfen";
   var sec=takeSec, mb=blob.size/1048576;
   var tail=" · "+mb.toFixed(1)+" MB"+(sec>0?" · "+Math.round(blob.size*8/sec/1e6)+" Mbit/s":"");
@@ -871,6 +945,7 @@ function closeReview(){
   if(v.src){URL.revokeObjectURL(v.src);v.removeAttribute("src");v.load()}
   $("review").classList.remove("on");
   blob=null;chunks=[];reset();
+  resumeCam();
 }
 function saveTake(){
   if(!blob)return;
