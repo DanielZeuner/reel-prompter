@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "scripts": [
     {
       "id": "nl-danke-erw",
@@ -56,62 +56,6 @@
         "7. Elternteil und Kind von hinten am Eingang, Hand in Hand. Bank am Mattenrand, wo Eltern zuschauen.",
         "8. Kinderkurs: Füße in einer Reihe, Aufwärmen von hinten, Gürtel binden, Abklatschen mit der Trainerhand.",
         "9. Erwachsene auf der Matte winken oder klatschen ab."
-      ]
-    },
-    {
-      "id": "r101",
-      "group": "Als Nächstes · Dreh Sa",
-      "label": "R101 · Mo 21.12. · Zwei Gyms, gleiches Verkaufsprogramm",
-      "target": 74,
-      "paragraphs": [
-        "Ein Gym, das ich berate, hatte sich vorher bei einem Berater aus der Kampfsportszene ein hartes Verkaufsprogramm geholt. Damit ist es sehr schnell gewachsen. Und dann sind die Leute nicht mehr wiedergekommen. Eine Kündigung nach der anderen.",
-        "Als ich das bei uns im Team erzählt habe, kannte einer dieselbe Geschichte aus einem anderen Gym. Gleiches Programm, gleicher Druck im Gespräch.",
-        "Nur haben die früher aufgehört. Als die ersten Kündigungen kamen und die ersten schlechten Bewertungen bei Google, haben sie den Stecker gezogen.",
-        "Das zweite Gym hat geschaut, was nach dem Abschluss passiert. Genau das machen viele nicht.",
-        "Eine Abschlussquote, die steigt, während die frühen Kündigungen steigen, ist keine gute Quote. Sie zeigt nur, wie viel Druck dein Team machen kann.",
-        "Schau dir deshalb nie die Abschlüsse allein an. Schau, wie viele davon nach drei Monaten noch kommen.",
-        "Und wie das System aus meiner eigenen Schule bei dir funktionieren kann: Geh auf dojotrust.de und überzeug dich selbst."
-      ]
-    },
-    {
-      "id": "r100",
-      "group": "Als Nächstes · Dreh Sa",
-      "label": "R100 · Di 22.12. · Ein Nein ist ein Ergebnis",
-      "target": 60,
-      "paragraphs": [
-        "Ein Nein ist ein Ergebnis. „Ich melde mich“ nicht.",
-        "Vor Kurzem habe ich mit dem Beraterteam eines Gyms, das ich berate, einen ganzen Tag Rollenspiel gemacht. Es gab nur ein Ziel: Niemand geht nach dem Probetraining ohne Ergebnis.",
-        "Ergebnis heißt: Er wird Mitglied. Oder er hat einen festen Termin vor Ort, mit Datum. Oder er sagt klar Nein, und du weißt, warum.",
-        "Kein Ergebnis ist: „Ich melde mich.“ Und auch kein zweites Probetraining irgendwann.",
-        "Ein Nein mit Grund hilft dir. Du weißt, woran es lag, und machst es beim Nächsten besser. Ein Vielleicht hilft keinem. Es steht auf deiner Liste und wird jeden Tag kälter.",
-        "Schau diese Woche nach jedem Probetraining hin: Welches der drei Ergebnisse war es? Und wie oft war es keins?"
-      ]
-    },
-    {
-      "id": "r102",
-      "group": "Als Nächstes · Dreh Sa",
-      "label": "R102 · Mi 23.12. · Bei uns läuft keiner barfuß aufs Klo",
-      "target": 60,
-      "paragraphs": [
-        "Bei uns läuft keiner barfuß aufs Klo.",
-        "Auf der Matte trainieren wir barfuß. Beim Kickboxen, im MMA, im Luta Livre. Aber von der Mattenkante bis zum Sanitärbereich gilt Schuhpflicht. Für den Weg reichen Latschen. Die Kinder kennen das genauso: barfuß auf die Matte, mit Flip-Flops zur Toilette.",
-        "Warum? Was auf dem Boden der Toilette liegt, landet sonst auf der Matte. Und auf der Matte liegt zwei Minuten später jemand mit dem Gesicht.",
-        "Die Regel erklären wir nicht erst, wenn einer barfuß aus der Toilette kommt. Wir zeigen sie beim Herumführen vor dem ersten Training. Umkleide, Sanitärbereich, Schuhpflicht, dann erst der Trainingsraum. Wer das am ersten Tag sieht, muss später nicht ermahnt werden.",
-        "Wenn du morgen einen Gast herumführst, zeig ihm die Schuhpflicht, bevor er die Matte sieht."
-      ]
-    },
-    {
-      "id": "r103",
-      "group": "Als Nächstes · Dreh Sa",
-      "label": "R103 · Di 29.12. · Beim ersten Mal wird kein Kind abgegeben",
-      "target": 70,
-      "paragraphs": [
-        "Beim ersten Mal darf bei uns kein Kind abgegeben werden.",
-        "Manche Eltern bringen ihr Kind zum Probetraining, sagen kurz Hallo und fahren einkaufen. Beim ersten Mal geht das bei uns nicht. Ein Elternteil bleibt im Haus.",
-        "Klar, nach dem Training reden wir über die Mitgliedschaft. Aber mir geht es um mehr. Ich will, dass die Eltern sehen, wie wir auf ihr Kind aufpassen und wie wir es trainieren. Wir sind nicht einfach ein Hort, wo du dein Kind abgibst.",
-        "Dazu kommt: Wir kennen das Kind noch nicht. Bekommt es Angst oder kann es nicht mehr, soll Mama oder Papa da sein.",
-        "Zuschauen geht durchs Glasfenster oder über die Kamera. Auf der Matte stehen bis zu drei Trainer, einer davon nur für die neuen Kids.",
-        "Schreib in die Bestätigung fürs Kinder-Probetraining, dass ein Elternteil beim ersten Mal im Haus bleibt. Dann gibt es an der Tür keine Diskussion."
       ]
     },
     {
@@ -196,6 +140,62 @@
         "8 · Zehn Sekunden ruhig in die Kamera schauen, ohne zu reden. Darüber kommen später Kundenzitate.",
         "9 · Leere Halle, Matte, Licht. Zehn Sekunden Stimmung.",
         "10 · Du schreibst Zahlen auf einen Block oder ein Whiteboard."
+      ]
+    },
+    {
+      "id": "r101",
+      "group": "Archiv · schon gedreht",
+      "label": "R101 · Zwei Gyms, gleiches Verkaufsprogramm (Dreh Di 15.12. · Mo 21.12. 21:00 · gedreht)",
+      "target": 74,
+      "paragraphs": [
+        "Ein Gym, das ich berate, hatte sich vorher bei einem Berater aus der Kampfsportszene ein hartes Verkaufsprogramm geholt. Damit ist es sehr schnell gewachsen. Und dann sind die Leute nicht mehr wiedergekommen. Eine Kündigung nach der anderen.",
+        "Als ich das bei uns im Team erzählt habe, kannte einer dieselbe Geschichte aus einem anderen Gym. Gleiches Programm, gleicher Druck im Gespräch.",
+        "Nur haben die früher aufgehört. Als die ersten Kündigungen kamen und die ersten schlechten Bewertungen bei Google, haben sie den Stecker gezogen.",
+        "Das zweite Gym hat geschaut, was nach dem Abschluss passiert. Genau das machen viele nicht.",
+        "Eine Abschlussquote, die steigt, während die frühen Kündigungen steigen, ist keine gute Quote. Sie zeigt nur, wie viel Druck dein Team machen kann.",
+        "Schau dir deshalb nie die Abschlüsse allein an. Schau, wie viele davon nach drei Monaten noch kommen.",
+        "Und wie das System aus meiner eigenen Schule bei dir funktionieren kann: Geh auf dojotrust.de und überzeug dich selbst."
+      ]
+    },
+    {
+      "id": "r100",
+      "group": "Archiv · schon gedreht",
+      "label": "R100 · Ein Nein ist ein Ergebnis (Dreh Di 15.12. · Di 22.12. 21:00 · gedreht)",
+      "target": 60,
+      "paragraphs": [
+        "Ein Nein ist ein Ergebnis. „Ich melde mich“ nicht.",
+        "Vor Kurzem habe ich mit dem Beraterteam eines Gyms, das ich berate, einen ganzen Tag Rollenspiel gemacht. Es gab nur ein Ziel: Niemand geht nach dem Probetraining ohne Ergebnis.",
+        "Ergebnis heißt: Er wird Mitglied. Oder er hat einen festen Termin vor Ort, mit Datum. Oder er sagt klar Nein, und du weißt, warum.",
+        "Kein Ergebnis ist: „Ich melde mich.“ Und auch kein zweites Probetraining irgendwann.",
+        "Ein Nein mit Grund hilft dir. Du weißt, woran es lag, und machst es beim Nächsten besser. Ein Vielleicht hilft keinem. Es steht auf deiner Liste und wird jeden Tag kälter.",
+        "Schau diese Woche nach jedem Probetraining hin: Welches der drei Ergebnisse war es? Und wie oft war es keins?"
+      ]
+    },
+    {
+      "id": "r102",
+      "group": "Archiv · schon gedreht",
+      "label": "R102 · Bei uns läuft keiner barfuß aufs Klo (Dreh Di 15.12. · Mi 23.12. 21:00 · gedreht)",
+      "target": 60,
+      "paragraphs": [
+        "Bei uns läuft keiner barfuß aufs Klo.",
+        "Auf der Matte trainieren wir barfuß. Beim Kickboxen, im MMA, im Luta Livre. Aber von der Mattenkante bis zum Sanitärbereich gilt Schuhpflicht. Für den Weg reichen Latschen. Die Kinder kennen das genauso: barfuß auf die Matte, mit Flip-Flops zur Toilette.",
+        "Warum? Was auf dem Boden der Toilette liegt, landet sonst auf der Matte. Und auf der Matte liegt zwei Minuten später jemand mit dem Gesicht.",
+        "Die Regel erklären wir nicht erst, wenn einer barfuß aus der Toilette kommt. Wir zeigen sie beim Herumführen vor dem ersten Training. Umkleide, Sanitärbereich, Schuhpflicht, dann erst der Trainingsraum. Wer das am ersten Tag sieht, muss später nicht ermahnt werden.",
+        "Wenn du morgen einen Gast herumführst, zeig ihm die Schuhpflicht, bevor er die Matte sieht."
+      ]
+    },
+    {
+      "id": "r103",
+      "group": "Archiv · schon gedreht",
+      "label": "R103 · Beim ersten Mal wird kein Kind abgegeben (Dreh Di 15.12. · Di 29.12. 21:00 · gedreht)",
+      "target": 70,
+      "paragraphs": [
+        "Beim ersten Mal darf bei uns kein Kind abgegeben werden.",
+        "Manche Eltern bringen ihr Kind zum Probetraining, sagen kurz Hallo und fahren einkaufen. Beim ersten Mal geht das bei uns nicht. Ein Elternteil bleibt im Haus.",
+        "Klar, nach dem Training reden wir über die Mitgliedschaft. Aber mir geht es um mehr. Ich will, dass die Eltern sehen, wie wir auf ihr Kind aufpassen und wie wir es trainieren. Wir sind nicht einfach ein Hort, wo du dein Kind abgibst.",
+        "Dazu kommt: Wir kennen das Kind noch nicht. Bekommt es Angst oder kann es nicht mehr, soll Mama oder Papa da sein.",
+        "Zuschauen geht durchs Glasfenster oder über die Kamera. Auf der Matte stehen bis zu drei Trainer, einer davon nur für die neuen Kids.",
+        "Schreib in die Bestätigung fürs Kinder-Probetraining, dass ein Elternteil beim ersten Mal im Haus bleibt. Dann gibt es an der Tür keine Diskussion."
       ]
     },
     {
