@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "scripts": [
     {
       "id": "nl-danke-erw",
@@ -81,6 +81,73 @@
         "Heute machen wir nach der Winterpause wieder auf. Vorsätze, Weihnachtsspeck, die Kinder wollen nach den Ferien was Neues. Die Anfragen kommen über Instagram, WhatsApp, die Website und das Telefon.",
         "Aber ein voller Posteingang ist noch keine volle Matte. Wer dir heute Abend schreibt, fragt oft auch bei zwei anderen Schulen an. Und er geht nicht zur besten. Er geht zu der, bei der es sofort weiterging.",
         "Darum schau diese Woche auf drei Stellen. Bekommt jede Anfrage sofort eine Antwort? Wird jedes gebuchte Probetraining vorbereitet? Und fasst jemand nach, wenn einer nicht kommt?",
+        "Und wie das System aus meiner eigenen Schule bei dir funktionieren kann: Geh auf dojotrust.de und überzeug dich selbst."
+      ]
+    },
+    {
+      "id": "r107",
+      "group": "Als Nächstes · Dreh Sa",
+      "label": "R107 · Di 05.01. · Bei uns wird keine Kündigung einfach abgeheftet",
+      "target": 77,
+      "paragraphs": [
+        "Bei uns wird keine Kündigung einfach abgeheftet.",
+        "Ich habe mir angeschaut, wann die Leute bei uns kündigen. Fast jede zweite Kündigung kommt mehr als hundert Tage vor dem Ende des Vertrags. Das sind über drei Monate, in denen der Mensch noch bei uns ist. Noch auf der Matte steht. Noch zu erreichen ist.",
+        "Viele Schulen nutzen diese Zeit nicht. Die Kündigung ist da, der Fall ist erledigt, am Ende ist er weg.",
+        "Bei uns geht an die Gekündigten ein Brief. Darin steht: Du kannst bis zu drei Monate pausieren, für 25 Cent am Tag, und wir nehmen die Kündigung zurück. Bei denen, die gekündigt haben und noch da sind, ist der häufigste Grund Zeit. Und Zeit ändert sich.",
+        "Es ist ein Brief und kein Anruf. Den liest man in Ruhe, und wer will, meldet sich selbst.",
+        "Schau dir morgen deine letzten fünf Kündigungen an. Wie viele Monate sind es noch bis zum Ende? In dieser Zeit kannst du noch etwas tun."
+      ]
+    },
+    {
+      "id": "r108",
+      "group": "Als Nächstes · Dreh Sa",
+      "label": "R108 · Mi 06.01. · Bei uns steht nichts in der Bestätigung, was an der Tür nicht stimmt",
+      "target": 59,
+      "paragraphs": [
+        "Bei uns steht nichts in der Bestätigung, was an der Tür nicht stimmt.",
+        "Das klingt selbstverständlich. Ist es nicht. Ein Gast liest: Eltern dürfen zuschauen, Wasser steht bereit, Parken direkt vor der Tür. Und dann kommt er an, und nichts davon stimmt.",
+        "Bei uns stimmt es. Eltern schauen durchs Glasfenster oder über die Kamera zu. Zum Trinken gibt es eine Wasseranlage, die Flasche bringt jeder selbst mit. Hinter dem Haus gibt es achtzehn Parkplätze.",
+        "Das sind drei Dinge, die ein neuer Gast vorher wissen will. Er fragt nicht danach. Er macht sich nur Gedanken, und die machen ihn unsicher, noch bevor er die Matte sieht.",
+        "Schreib heute drei Sätze für deine Bestätigung. Eltern, Getränk, Parken. Dann geh einmal hin und prüf, ob sie stimmen."
+      ]
+    },
+    {
+      "id": "r109",
+      "group": "Als Nächstes · Dreh Sa",
+      "label": "R109 · Do 07.01. · Jeden Mittwoch um zehn sagen mir Schulinhaber, was ich bauen soll",
+      "target": 64,
+      "paragraphs": [
+        "Jeden Mittwoch um zehn sitze ich im Zoom mit Schulinhabern. Kein Vortrag.",
+        "Jeder erzählt in einem Satz, was diese Woche gut lief. Dann nehmen wir ein Thema vor. Und am Ende bekommt jeder eine Aufgabe bis zum nächsten Mittwoch.",
+        "Die besten Ideen kommen aus der Runde selbst. Vor Weihnachten hatte ein Inhaber die Winterpause nicht im Kalender eingetragen. Gäste hatten schon Termine in der Zeit gebucht, in der sein Gym zu ist. Er musste sie umbuchen. Und bei mir steht jetzt auf der Liste, dass Dojo Trust bei einer Schließzeit warnen soll.",
+        "So wird bei uns gebaut. Ein Inhaber erzählt es mittwochs um zehn, und es landet auf meiner Liste. Kein Konzept am Schreibtisch, keine Umfrage.",
+        "Wie das System aus meiner eigenen Schule bei dir funktionieren kann: Geh auf dojotrust.de und überzeug dich selbst."
+      ]
+    },
+    {
+      "id": "r110",
+      "group": "Als Nächstes · Dreh Sa",
+      "label": "R110 · Fr 08.01. · Bei uns kauft keiner Handschuhe, bevor er Mitglied ist",
+      "target": 60,
+      "paragraphs": [
+        "Bei uns kauft keiner Handschuhe, bevor er Mitglied ist.",
+        "Im Januar kommen viele, die noch nie in einer Kampfsportschule waren. Sie wissen nicht, ob es etwas für sie ist. Und sie haben Angst, mit dem falschen Zeug aufzutauchen.",
+        "Darum müssen sie zum Probetraining nichts kaufen. Bequeme Sportklamotten, ein Euro für den Spind, eine Trinkflasche. Handschuhe können sie leihen. Wer unsicher ist, soll zuerst ausprobieren, nicht einkaufen. Kein Kauf vorher, und kein Paar Handschuhe im Schrank, das nach der ersten Stunde nie wieder jemand anfasst.",
+        "Gekauft wird erst nach der Unterschrift. Am Tag des Abschlusses gibt es zwanzig Prozent auf das Starterpaket, mindestens Handschuhe und Schienbeinschoner.",
+        "Sag deinen Gästen vorher, was sie nicht brauchen. Jede Sache, die sie erst besorgen müssen, ist eine Hürde mehr, bevor sie kommen."
+      ]
+    },
+    {
+      "id": "r111",
+      "group": "Als Nächstes · Dreh Sa",
+      "label": "R111 · Mo 11.01. · Wer kein Probetraining bucht, wird fast nie Mitglied",
+      "target": 62,
+      "paragraphs": [
+        "Wer kein Probetraining bucht, wird fast nie Mitglied.",
+        "Wir haben uns rund 6.900 Anfragen von Websites angeschaut. Von März bis November, bei 17 Schulen, die mit Dojo Trust arbeiten. Von denen, die kein Probetraining gebucht haben, wurden 0,9 Prozent Mitglied. Weniger als einer von hundert.",
+        "Wer gebucht hat und gekommen ist, wurde in gut einem Drittel der Fälle Mitglied.",
+        "Das heißt für deinen Januar: Eine Anfrage ist noch nichts. Entscheidend ist der Termin. Wer dir schreibt, ist ein Interessent. Wer einen Termin hat, ist ein Gast.",
+        "Zähl in diesem Monat jeden Abend, wie viele Anfragen einen Termin bekommen haben. Das ist die Zahl, an der du siehst, wie dein Januar läuft.",
         "Und wie das System aus meiner eigenen Schule bei dir funktionieren kann: Geh auf dojotrust.de und überzeug dich selbst."
       ]
     },
