@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "scripts": [
     {
       "id": "nl-danke-erw",
@@ -149,6 +149,20 @@
         "Das heißt für deinen Januar: Eine Anfrage ist noch nichts. Entscheidend ist der Termin. Wer dir schreibt, ist ein Interessent. Wer einen Termin hat, ist ein Gast.",
         "Zähl in diesem Monat jeden Abend, wie viele Anfragen einen Termin bekommen haben. Das ist die Zahl, an der du siehst, wie dein Januar läuft.",
         "Und wie das System aus meiner eigenen Schule bei dir funktionieren kann: Geh auf dojotrust.de und überzeug dich selbst."
+      ]
+    },
+    {
+      "id": "r112",
+      "group": "Als Nächstes · Dreh Sa",
+      "label": "R112 · Werbeanzeige, ohne Sendetermin · 20 Euro fürs Probetraining, und es buchen genauso viele",
+      "target": 65,
+      "paragraphs": [
+        "Zwanzig Euro fürs Probetraining. Und es buchen genauso viele wie vorher.",
+        "Eine Kampfsportschule, die ich betreue, hat das Probetraining bis Juli verschenkt. Im Schnitt 115 Buchungen im Monat. Ab August hat es zehn Euro gekostet, seit Oktober zwanzig. Im September und Oktober waren es im Schnitt 118.",
+        "Und es kommen mehr. Als es kostenlos war, sind von zehn knapp sieben erschienen. Mit Preis waren es gut acht.",
+        "Ich habe für die Schule die Website gebaut, die Anzeigen und den ganzen Weg dahinter. Der Gast sucht sich seinen Termin selbst aus und wird automatisch erinnert. Dafür muss bei dir keiner mehr hinterhertelefonieren.",
+        "Im Oktober haben 89 Leute ihr Probetraining bezahlt. Rund 1.600 Euro, die es vorher nicht gab.",
+        "Du verschenkst dein Probetraining noch? Geh auf dojotrust.de und schau dir an, wie das bei dir laufen kann."
       ]
     },
     {
