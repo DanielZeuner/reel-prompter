@@ -1,6 +1,61 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-26",
   "scripts": [
+    {
+      "id": "w2-hook-e",
+      "group": "Webinar 13.01. · Dreh Mi 30.12.",
+      "label": "W1 · Einstieg „Ich bekomme keine Anfragen“ · 3× sprechen",
+      "target": 11,
+      "paragraphs": [
+        "„Ich bekomme keine Anfragen.“",
+        "Das hat mir im Dezember jemand mit eigener Kampfsportschule in den Chat geschrieben.",
+        "Das Geld für Meta, Flyer und Plakate war da schon ausgegeben."
+      ]
+    },
+    {
+      "id": "w2-hook-g",
+      "group": "Webinar 13.01. · Dreh Mi 30.12.",
+      "label": "W2 · Einstieg „Antwortet auch nachts um elf“ · 3× sprechen",
+      "target": 6,
+      "paragraphs": [
+        "Meine Kampfsportschule antwortet auch nachts um elf.",
+        "Am Handy sitzt da keiner mehr."
+      ]
+    },
+    {
+      "id": "w2-hook-f",
+      "group": "Webinar 13.01. · Dreh Mi 30.12.",
+      "label": "W3 · Einstieg „Über 300 Mitglieder“ · 3× sprechen",
+      "target": 8,
+      "paragraphs": [
+        "Deine Kampfsportschule hat über 300 Mitglieder, und die Zahl steht seit Monaten?",
+        "Dann ist das hier für dich."
+      ]
+    },
+    {
+      "id": "w2-hook-d",
+      "group": "Webinar 13.01. · Dreh Mi 30.12.",
+      "label": "W4 · Einstieg „Du kennst mich von Instagram“ · 3× sprechen",
+      "target": 12,
+      "paragraphs": [
+        "Du hast eine Kampfsportschule und kennst mich wahrscheinlich schon von Instagram.",
+        "Im Dezember ging es in meinem Webinar um Anfragen, die liegen bleiben.",
+        "Diesmal zeige ich dir, wie ich mit KI und Automationen neue reinhole."
+      ]
+    },
+    {
+      "id": "w2-mitte",
+      "group": "Webinar 13.01. · Dreh Mi 30.12.",
+      "label": "W5 · Mittelteil mit Schluss · 2× in einem Durchgang",
+      "target": 38,
+      "paragraphs": [
+        "Ich sehe im Moment zwei Arten von Kampfsportschulen. Bei den einen kommt kaum eine Anfrage an. Bei den anderen kommen welche, und abends hat keiner mehr Zeit zu antworten.",
+        "Ich war K1-Europameister, habe selbst eine Kampfsportschule und bin gelernter Fachinformatiker. Also habe ich gebaut, was ich nirgends kaufen konnte: Dojo Trust, eine Software nur für Kampfsportschulen.",
+        "Am Mittwoch, dem 13. Januar, zeige ich dir live, wie Werbung, KI und Automationen damit zusammenlaufen. Von der ersten Anzeige bis zum Probetraining, auch nachts um elf.",
+        "Live, kostenlos, eine Stunde.",
+        "Klick auf „Mehr dazu“ und trag dich ein."
+      ]
+    },
     {
       "id": "r109",
       "group": "Als Nächstes · Dreh Mi 23.12.",
