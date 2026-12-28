@@ -2,20 +2,6 @@
   "updated": "2026-12-28",
   "scripts": [
     {
-      "id": "r112",
-      "group": "Gedreht 28.12. · wird gerade geschnitten",
-      "label": "R112 · Werbeanzeige, ohne Sendetermin · 20 Euro fürs Probetraining, und es buchen genauso viele",
-      "target": 65,
-      "paragraphs": [
-        "Zwanzig Euro fürs Probetraining. Und es buchen genauso viele wie vorher.",
-        "Eine Kampfsportschule, die ich betreue, hat das Probetraining bis Juli verschenkt. Im Schnitt 115 Buchungen im Monat. Ab August hat es zehn Euro gekostet, seit Oktober zwanzig. Im September und Oktober waren es im Schnitt 118.",
-        "Und es kommen mehr. Als es kostenlos war, sind von zehn knapp sieben erschienen. Mit Preis waren es gut acht.",
-        "Ich habe für die Schule die Website gebaut, die Anzeigen und den ganzen Weg dahinter. Der Gast sucht sich seinen Termin selbst aus und wird automatisch erinnert. Dafür muss bei dir keiner mehr hinterhertelefonieren.",
-        "Im Oktober haben 89 Leute ihr Probetraining bezahlt. Rund 1.600 Euro, die es vorher nicht gab.",
-        "Du verschenkst dein Probetraining noch? Geh auf dojotrust.de und schau dir an, wie das bei dir laufen kann."
-      ]
-    },
-    {
       "id": "ff-broll",
       "group": "Geparkt · B-Roll Full-Funnel",
       "label": "FF B-Roll-Liste · NICHT SPRECHEN, nur abhaken (nicht gedreht, Anzeigen sind ohne fertig, nur bei Gelegenheit)",
