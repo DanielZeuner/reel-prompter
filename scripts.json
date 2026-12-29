@@ -1,6 +1,82 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "scripts": [
+    {
+      "id": "ms-hook1",
+      "group": "Jetzt drehen · La Familia „Leute, macht Sport“",
+      "label": "S1 · Einstieg „Leute, macht Sport“ · 3× sprechen",
+      "target": 7,
+      "paragraphs": [
+        "Leute, macht Sport!",
+        "Ich komme gerade vom Training, ich bin komplett durch, und genau deshalb nehme ich das jetzt auf."
+      ]
+    },
+    {
+      "id": "ms-hook2",
+      "group": "Jetzt drehen · La Familia „Leute, macht Sport“",
+      "label": "S2 · Einstieg „Neues Jahr“ · 3× sprechen",
+      "target": 5,
+      "paragraphs": [
+        "Du willst im neuen Jahr endlich Sport machen?",
+        "Dann mach es nicht allein."
+      ]
+    },
+    {
+      "id": "ms-hook3",
+      "group": "Jetzt drehen · La Familia „Leute, macht Sport“",
+      "label": "S3 · Einstieg „Keine KI“ · 3× sprechen",
+      "target": 5,
+      "paragraphs": [
+        "Eine Sache bringt dir keine KI bei:",
+        "dranbleiben, wenn es anstrengend wird."
+      ]
+    },
+    {
+      "id": "ms-a",
+      "group": "Jetzt drehen · La Familia „Leute, macht Sport“",
+      "label": "S4 · Was es dir gebracht hat · 2× sprechen",
+      "target": 18,
+      "paragraphs": [
+        "Das Wichtigste, was mir Kampfsport gegeben hat, ist Konditionierung. Im Sport und im Leben.",
+        "Du lernst, weiterzumachen, auch wenn du müde bist.",
+        "[Jetzt frei: eine Situation aus deinem Leben, in der dir genau das geholfen hat. Ein bis zwei Sätze.]"
+      ]
+    },
+    {
+      "id": "ms-b",
+      "group": "Jetzt drehen · La Familia „Leute, macht Sport“",
+      "label": "S5 · Warum in der Gruppe · 2× sprechen",
+      "target": 20,
+      "paragraphs": [
+        "Hier hast du einen Trainer, der dich führt, und eine Gruppe, die dich mitzieht.",
+        "In einer Einheit trainierst du Kraft, Ausdauer und Schnelligkeit.",
+        "Raus aus dem müden Alltag, rauf auf die Matte.",
+        "Egal ob Kind, Jugendlicher oder Erwachsener."
+      ]
+    },
+    {
+      "id": "ms-ende",
+      "group": "Jetzt drehen · La Familia „Leute, macht Sport“",
+      "label": "S6 · Abschluss · 2× sprechen",
+      "target": 6,
+      "paragraphs": [
+        "Komm zum Probetraining in den La Familia Fightclub in Erfurt.",
+        "One Team, One Familia."
+      ]
+    },
+    {
+      "id": "ms-broll",
+      "group": "Jetzt drehen · La Familia „Leute, macht Sport“",
+      "label": "S7 · Einspieler · NICHT SPRECHEN, nur abhaken",
+      "target": 0,
+      "paragraphs": [
+        "Je 5 bis 10 Sekunden, hochkant, Handy hinstellen. Kein Ton nötig.",
+        "1 · Du am Sandsack, einmal von weit, einmal nah.",
+        "2 · Du beim Seilspringen.",
+        "3 · Hände und Bandagen, ganz nah.",
+        "4 · Schweiß im Gesicht, ganz nah."
+      ]
+    },
     {
       "id": "ff-broll",
       "group": "Geparkt · B-Roll Full-Funnel",
